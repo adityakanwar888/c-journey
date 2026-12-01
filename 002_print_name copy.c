@@ -1,5 +1,5 @@
 #include <stdio.h>
 int main() {
-    printf("Name: Yashasvi\nCourse: B.Tech\n");
+    printf("Name: aditya\nCourse: B.Tech\n");
     return 0;
 }
